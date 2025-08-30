@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript-Task</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+        <div class="form-group">
+            <label for="number">Enter a number</label>
+            <input type="number" id="number" step="any">
+        </div>
+        
+        <div class="form-group">
+            <label for="splits">Enter number of times you want to split</label>
+            <input type="number" id="splits" min="1" step="1">
+        </div>
+        
+        <button class="split-button" onclick="performSplit()">Split</button>
+        
+        <div id="results" class="results">
+            <div id="visualSplits" class="visual-splits"></div>
+        </div>
+    </div>
+    <script src="/index.js"></script>
+</body>
+</html>
